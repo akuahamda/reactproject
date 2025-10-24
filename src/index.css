@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: darkslategrey;
+}
+#main{
+  width: 500px;
+  height: 600px;
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px;
+}
+.hearder{
+  text-align: center;
+  padding: 15px;
+}
+#formitem{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.formwrapper{
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.formwrapper > input{
+  border: none;
+  font-size: 20px;
+  outline: none;
+}
+#formitem{
+  padding: 20px;
+}
+.labelbag{
+  font-weight: bold;
+  font-size: large;
+}
+.linkwrapper{
+  display: flex;
+  justify-content: right;
+}
+.linkwrapper > a{
+  text-decoration: none;
+  padding: 10px;
+  color: grey;
+}
+.btninput{
+  background-color: rgba(50, 99, 96, 0.74);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  font-size: 20px;
+  display: flex;
+  width: 50%;
+}
+.submitbtn{
+  display: flex;
+  justify-content: center;
+}
